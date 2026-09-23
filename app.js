@@ -149,7 +149,32 @@ function emptyState(title, text) {
 }
 
 function renderEvents() {
-  content.innerHTML = `<div class="page events-page"><section class="detail-head"><span class="eyebrow">Афиша отеля</span><h1>События</h1><p>Встречи, праздники и особые вечера в «Облепихе».</p></section>${emptyState("Новые события скоро", "Загляните сюда чуть позже.")}</div>`;
+  currentGallery = [
+    {
+      name: "Новогодние корпоративы",
+      url: "media/events/new-year-corporate.jpg"
+    }
+  ];
+
+  content.innerHTML = `<div class="page events-page">
+    <section class="detail-head">
+      <span class="eyebrow">Афиша отеля</span>
+      <h1>События</h1>
+      <p>Встречи, праздники и особые вечера в «Облепихе».</p>
+    </section>
+
+    <button
+      type="button"
+      class="menu-page-image event-poster"
+      data-image-index="0"
+      aria-label="Открыть афишу новогодних корпоративов"
+    >
+      <img
+        src="media/events/new-year-corporate.jpg"
+        alt="Новогодние корпоративы в гостиничном комплексе Облепиха"
+      >
+    </button>
+  </div>`;
 }
 
 function openImage(index) {

@@ -31,11 +31,10 @@ const CATEGORY_PREVIEWS = Object.freeze({
   sauna: "media/sauna/preview.jpg"
 });
 
-const BANKET_MENU = [
-  { name: "Меню · страница 1", url: "media/banket/menu/menu_01.jpg" },
-  { name: "Меню · страница 2", url: "media/banket/menu/menu_02.jpg" },
-  { name: "Меню · страница 3", url: "media/banket/menu/menu_03.jpg" }
-];
+const BANKET_MENU = Array.from({ length: 12 }, (_, index) => {
+  const page = index + 1;
+  return { name: `Меню · страница ${page}`, url: `media/banket/menu/menu_${String(page).padStart(2, "0")}.webp` };
+});
 
 const BERRY_BRANCHES = [
   "media/decor/branch-1.png",
@@ -140,7 +139,7 @@ function renderBanketMenu() {
   currentGallery = BANKET_MENU;
   content.innerHTML = `<div class="page menu-page">
     <section class="detail-head"><span class="eyebrow">Банкетный зал</span><h1>Меню</h1></section>
-    <div class="menu-pages">${BANKET_MENU.map((item, index) => `<button type="button" class="menu-page-image" data-image-index="${index}"><img src="${item.url}" alt="${escapeHtml(item.name)}"></button>`).join("")}</div>
+    <div class="menu-pages">${BANKET_MENU.map((item, index) => `<button type="button" class="menu-page-image" data-image-index="${index}"><img src="${item.url}" alt="${escapeHtml(item.name)}" loading="lazy" decoding="async"></button>`).join("")}</div>
   </div>`;
 }
 

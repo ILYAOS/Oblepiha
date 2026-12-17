@@ -292,6 +292,102 @@ window.OBLEPIHA_CONTENT = [
     "key": "rooms",
     "items": [
       {
+        "name": "Номер гостиницы · фото 1",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-01.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 2",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-02.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 3",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-03.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 4",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-04.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 5",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-05.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 6",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-06.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 7",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-07.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 8",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-08.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 9",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-09.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 10",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-10.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 11",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-11.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 12",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-12.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 13",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-13.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 14",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-14.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 15",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-15.webp"
+      },
+      {
+        "name": "Номер гостиницы · фото 16",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/rooms/photo-16.webp"
+      },
+      {
         "name": "Здесь даже будильник звучит приятнее",
         "kind": "image",
         "group": "image",
@@ -353,6 +449,210 @@ window.OBLEPIHA_CONTENT = [
     "description": "Пар, гидромассаж и пространство для настоящего отдыха",
     "key": "sauna",
     "items": [
+      {
+        "name": "Сауна и зона отдыха · фото 1",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-01.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 2",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-02.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 3",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-03.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 4",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-04.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 5",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-05.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 6",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-06.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 7",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-07.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 8",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-08.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 9",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-09.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 10",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-10.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 11",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-11.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 12",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-12.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 13",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-13.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 14",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-14.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 15",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-15.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 16",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-16.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 17",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-17.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 18",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-18.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 19",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-19.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 20",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-20.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 21",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-21.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 22",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-22.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 23",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-23.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 24",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-24.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 25",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-25.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 26",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-26.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 27",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-27.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 28",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-28.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 29",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-29.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 30",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-30.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 31",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-31.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 32",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-32.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 33",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-33.webp"
+      },
+      {
+        "name": "Сауна и зона отдыха · фото 34",
+        "kind": "image",
+        "group": "gallery",
+        "url": "media/sauna/photo-34.webp"
+      },
       {
         "name": "Спойлер из этой сауны не хочется уходить",
         "kind": "image",
